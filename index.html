@@ -10,6 +10,8 @@
 </head>
 <body>
 
+<!-- Всё содержимое страницы — в главной области: экранный диктор сразу находит, где начинается страница -->
+<main class="page">
 <div class="clock-container" id="clock"></div>
 
 <audio id="bg-music" preload="none"></audio>
@@ -42,7 +44,7 @@
 
 <div class="bottom-container">
     <div class="table-card card">
-        <div class="table-scroll">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Список книг, прокрутка вбок">
         <table id="libraryTable" aria-describedby="table-desc">
             <caption id="table-desc" style="display:none;">Список книг</caption>
             <thead>
@@ -69,7 +71,8 @@
 </div>
 
 <p class="repo-link-line"><a class="repo-link" href="https://github.com/DubnovAlexey/Library" target="_blank" rel="noopener noreferrer">Исходный код на GitHub</a></p>
-<canvas id="explosion-canvas"></canvas>
+</main>
+<canvas id="explosion-canvas" aria-hidden="true"></canvas> <!-- салют — украшение, диктору не нужен -->
 
 <script src="homework.js"></script>
 </body>
